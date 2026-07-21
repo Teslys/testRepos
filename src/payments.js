@@ -5,3 +5,4 @@ function startPayment({ amount, currency }) {
 }
 
 module.exports = { startPayment };
+// webhook dogrulama uzerinde calisiliyor (tsk_01KY25354D9NB7BWSM342DJYJJ)
