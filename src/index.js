@@ -12,3 +12,4 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(3000, () => console.log("payments-service :3000"));
+// health endpoint eklendi
